@@ -1,0 +1,24 @@
+{
+  "name": "controle-de-pedidos",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/khemrajuniordev/Controle-de-Pedidos.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "bugs": {
+    "url": "https://github.com/khemrajuniordev/Controle-de-Pedidos/issues"
+  },
+  "homepage": "https://github.com/khemrajuniordev/Controle-de-Pedidos#readme",
+  "dependencies": {
+    "typescript": "^7.0.2"
+  }
+}
