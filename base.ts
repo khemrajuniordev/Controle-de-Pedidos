@@ -35,3 +35,22 @@
     status: "pago",
   },
 ];
+
+
+// Pessoa 2 (Cadastro) - Criar novo pedido
+function criarPedido(cliente: string, valor: number): Pedido {
+  const proximoId: number =
+    pedidosIniciais.length > 0
+      ? Math.max(...pedidosIniciais.map((pedido) => pedido.id)) + 1
+      : 1;
+
+  const novoPedido: Pedido = {
+    id: proximoId,
+    cliente,
+    valor,
+    status: "pendente",
+  };
+
+  pedidosIniciais.push(novoPedido);
+  return novoPedido;
+}
